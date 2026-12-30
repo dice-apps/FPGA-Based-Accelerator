@@ -1,0 +1,9 @@
+# Ignore folders
+
+literature/
+
+
+# Ignore files
+
+*.log
+*.tmp
